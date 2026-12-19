@@ -7,7 +7,7 @@
 Summary:	A generic library for injecting 802.11 frames
 Name:		%{name}
 Version:	163
-Release:	1
+Release:	2
 License:	GPL
 Group:		Networking/Other
 URL:		https://802.11ninja.net/
